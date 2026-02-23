@@ -1,0 +1,36 @@
+.carousel {
+  /* make carousel full-bleed (edge-to-edge) and prevent overflow when images use object-fit */
+  overflow: hidden;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw; /* center full-viewport width */
+  margin-right: -50vw;
+}
+
+/* Set a consistent, responsive height for carousel images and cover the area */
+.carousel-inner {
+  /* use viewport height for responsiveness; adjust 40vh/50vh as you prefer */
+  height: 80vh;
+}
+
+.carousel-inner .carousel-item,
+.carousel-inner .carousel-item img {
+  height: 80vh;
+}
+
+.carousel-inner .carousel-item img {
+  width: 100%;
+  min-width: 100%;
+  object-fit: cover; /* crop to cover without changing layout */
+  display: block;
+}
+
+@media (max-width: 576px) {
+  .carousel-inner,
+  .carousel-inner .carousel-item,
+  .carousel-inner .carousel-item img {
+    height: 30vh;
+  }
+}
