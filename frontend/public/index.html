@@ -1,11 +1,118 @@
+HTML
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Student ERP</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Student ERP - A centralized platform for student management and academic activities."
+    />
+
+    <title>Student ERP | Dashboard</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f6fb;
+        color: #1e293b;
+      }
+
+      header {
+        background-color: #1e3a8a;
+        color: white;
+        padding: 24px 40px;
+      }
+
+      header h1 {
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+
+      header p {
+        font-size: 14px;
+        color: #dbeafe;
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 60px auto;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .welcome-card {
+        background-color: white;
+        padding: 50px 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      }
+
+      .welcome-card h2 {
+        font-size: 30px;
+        color: #1e3a8a;
+        margin-bottom: 15px;
+      }
+
+      .welcome-card p {
+        font-size: 16px;
+        color: #64748b;
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .welcome-card a {
+        display: inline-block;
+        background-color: #2563eb;
+        color: white;
+        text-decoration: none;
+        padding: 12px 28px;
+        border-radius: 6px;
+        font-weight: bold;
+      }
+
+      .welcome-card a:hover {
+        background-color: #1d4ed8;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #64748b;
+        font-size: 14px;
+      }
+    </style>
   </head>
+
   <body>
-  <div id="root"></div>
+    <header>
+      <h1>Student ERP</h1>
+      <p>Student Management Portal</p>
+    </header>
+
+    <main>
+      <section class="welcome-card">
+        <h2>Welcome to Student ERP</h2>
+
+        <p>
+          Manage your academic activities, access student information,
+          and stay updated with everything happening in your institution
+          through one centralized platform.
+        </p>
+
+        <a href="#root">Get Started</a>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Student ERP. All rights reserved.
+    </footer>
   </body>
 </html>
